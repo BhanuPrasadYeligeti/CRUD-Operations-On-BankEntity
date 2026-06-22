@@ -2,6 +2,9 @@
 TRigger build in jenkins Automatically
 second triggerwwwww
 
+second trigger
+llll
+qqq
 
 
 
