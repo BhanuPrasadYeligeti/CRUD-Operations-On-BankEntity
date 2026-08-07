@@ -177,7 +177,7 @@ public class BankController {
         }
     }
     @PutMapping("/tomcat/up/{id}")
-    public  ResponseEntity<BankEntity> up(@PathVariable int id,@RequestBody BankEntity bankEntity)
+    public  ResponseEntity<BankEntity> up(@PathVariable int id,@RequestBody BankEntity bankEntityssss)
     {
         BankEntity bank=bankService.up(id,bankEntity);
         if(bank!=null)
